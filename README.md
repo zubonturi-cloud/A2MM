@@ -3,8 +3,9 @@
 This is a reproduction of a 9-voice synthesizer card that was widely available in the 1980s as a peripheral card for Apple II clones.  
 Its core components are a 6522 (VIA) and three AY-3-8910 (PSG) chips.  
 The analog circuitry is optimized for the PSG chips manufactured by General Instrument (GI); consequently, it will not function correctly with PSG chips produced by Microchip.  
-While the hardware is compatible with software designed for the "VISTA Music Machine" the origins of that software remain unclear.  
-However, it is almost certain that the "VISTA" software is a modified version of the software originally developed by ALF.  
+While the hardware is compatible with software designed for the "VISTA Music Machine" the origins of that software remain unclear. ([Here](docs/About_the_VISTA_MUSIC_MACHINE_Software.md) is an examination of the contents of disk images that can currently be found online.)  
+However, it is almost certain that the "VISTA" software is a modified version of the software originally developed by ALF. 
+
 
 ## Features
 In terms of performance, this card had certain drawbacks compared to the MC16—a flagship model from ALF Products—such as the inability to output an accurate 440Hz tone (due to its master clock being tied to the Apple II’s 1.023MHz system clock, whereas the MC16 used a 1.782MHz crystal), a lower 12-bit resolution for its PSG counters, and a D/A converter with only 16 output levels. However, it offered a significant advantage: it could produce 9-voice output using just a single card, a task that would have required three MC16 units.
