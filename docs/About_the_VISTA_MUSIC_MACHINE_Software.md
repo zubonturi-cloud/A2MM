@@ -1,5 +1,9 @@
 # Notes on the Vista Music Machine Disk Images Found in Public Archives
 
+This document examines the manual and disk images that exist in the archives.
+I have not been able to confirm where the reference files originally came from, so the reliability of the information should be interpreted with considerable caution. For example, there is no evidence actually linking the document labeled "Vista Music Machine 9 Manual" to the Vista Computer Company of California, USA. Since numerous clones existed at the time, it is quite possible that the document in the archive was the accompanying documentation for one of them.
+Please also understand that the origins of the programs, the chronology of their modification, and similar matters remain conjecture.
+
 ## Software Bundled with the Vista Music Machine 9
 
 The [Vista Music Machine 9 Manual](https://mirrors.apple2.org.za/Apple%20II%20Documentation%20Project/Interface%20Cards/Audio/Vista%20Music%20Machine/Manuals/Vista%20Music%20Machine%209%20Manual.pdf) opens with the following product introduction.[^1]
@@ -18,7 +22,7 @@ The software section of the manual also describes these programs.
 > 2. the Play program for playing the songs once they have been entered,
 > 3. the Disco program which automatically plays user developed "albums" or collection of songs.
 
-From these descriptions, it seems reasonable to conclude that the software officially distributed for the Vista Music Machine consisted of these three programs: MELODIZE, PLAY, and DISCO.
+From these descriptions, it seems reasonable to conclude that the software officially distributed for the Vista Music Machine described here consisted of these three programs: MELODIZE, PLAY, and DISCO.
 
 ## About the Disk Images
 
@@ -34,6 +38,8 @@ The files contained in each disk image are as follows.
 
 ### Vista Music Machine 9 Album.dsk
 
+DOS 3.3 slave disk
+
 | File name | Type | Size |
 |---|---|---:|
 | HELLO | BAS | 1155 |
@@ -48,6 +54,8 @@ The files contained in each disk image are as follows.
 | HELLO1 | BAS | 1197 |
 
 ### Vista Music Machine 9 Melodize.dsk
+
+DOS 3.3 master disk
 
 | File name | Type | Size |
 |---|---|---:|
@@ -76,6 +84,8 @@ The files contained in each disk image are as follows.
 
 ### Vista Music Machine 9 Music 85 Watt.dsk
 
+DOS 3.3 slave disk
+
 | File name | Type | Size |
 |---|---|---:|
 | HELLO | BAS | 1155 |
@@ -96,6 +106,8 @@ The files contained in each disk image are as follows.
 | M:5 | INT | 13620 |
 
 ### Vista Music Machine 9 Voices Slot autofind.dsk
+
+DOS 3.3 master disk
 
 | File name | Type | Size |
 |---|---|---:|
@@ -124,6 +136,8 @@ The files contained in each disk image are as follows.
 | BOX | INT | 555 |
 
 ### Vista Music Machine 9 Voices.dsk
+
+DOS 3.3 master disk
 
 | File name | Type | Size |
 |---|---|---:|
@@ -159,25 +173,88 @@ With that set aside, the disk images can be divided into two broad groups based 
 ### Group 1
 
 Files with the same name in the three images of the first group are identical at the binary level.
-The image containing the most files is Vista Music Machine 9 Music 85 Watt.dsk. It is the only one that includes the MELODIZE program described in the manual. Conversely, there is no file in the other two images that is absent from Music 85 Watt. The files missing from the other two images are the MELODIZE program, which takes up the most space, and the five largest sample songs, in descending order of size. It is therefore natural to conclude that Music 85 Watt is the original, and that the other two are working disks from which large files were removed to free up space. All of the images contain both HELLO and HELLO1. These are identical except for what happens after startup, and it appears that the original HELLO program was renamed to HELLO1 and kept, while the modified version was saved as HELLO. The fact that this duplication appears unchanged on the other disks also strongly suggests that they all derive from a single original disk, with the other two being copies. For users who need a Vista Music Machine system disk, the Vista Music Machine 9 Music 85 Watt.dsk image is the most important.
+The image containing the most files is Vista Music Machine 9 Music 85 Watt.dsk. It is the only one that includes the MELODIZE program described in the manual. Conversely, there is no file in the other two images that is absent from Music 85 Watt. The files missing from the other two images are the MELODIZE program, which takes up the most space, and the five largest sample songs, in descending order of size. It is therefore natural to conclude that Music 85 Watt is closest to the original contents, and that the other two are working disks from which large files were removed to free up space. All of the images contain both HELLO and HELLO1. These are identical except for what happens after startup, and it appears that the original HELLO program was renamed to HELLO1 and kept, while the modified version was saved as HELLO. The fact that this duplication appears unchanged on the other disks also strongly suggests that they all derive from a single original disk, with the other two being copies. The Album and Voices disks have the same contents, but they differ in that the Album disk is a slave disk for 48K machines, whereas the Voices disk is a master disk that can boot according to the machine's memory size. Judging from the file composition, for users who need a Vista Music Machine system disk, the Vista Music Machine 9 Music 85 Watt.dsk image is the most important of these.
 
 ### Group 2
 
 The second group differs greatly from the first, and most of its files are unique.
 
 - Files in the first group that also appear in the second group
-  - INTBASIC (Voices Slot autofind)
+  - INTBASIC (in Voices Slot autofind)
 - Files that are identical within the second group
   - PLAY
 
 Apart from the files above, every file in the two images of the second group is unique, even where the file names match those elsewhere.
 The reasons for regarding these two .dsk images as one group are that "10 of the 14 sample songs are based on the same song files", that "both contain a program named LOADER.OBJ0", and that "both contain a program named COMPOSE". The group's other major characteristic is the use of French.
 
-In conclusion, these disks appear to be French-localized versions of the Vista software, or files from the process of localizing it.
-In particular, nearly all the files in Vista Music Machine 9 Voices Slot autofind.dsk have been localized into French. Sample songs M:1 through M:10 are the same song data as the same-named files on the Melodize disk, with the title text displayed during playback translated into French.
-The COMPOSE program is a modification of Vista's MELODIZE: the one on the Melodize disk is the English version, and the one on the Slot autofind disk is its French version.
-In addition, Slot autofind contains several French demos and apparently unfinished programs that I have not seen elsewhere. The Melodize disk also contains a small machine-code program called ORGUE (French for "organ") whose display is in French, though almost everything else on that disk is in English. Some programs, such as PLAY and DISCO, still have "ALF Products Inc." in their REM statements. My overall impression is that Melodize holds the original, pre-localization programs and song collection, while Slot autofind is the localized French system disk. These disks, especially Vista Music Machine 9 Voices Slot autofind.dsk, will likely be of particular interest to French-speaking users.
+#### Vista Music Machine 9 Melodize.dsk
+
+Although this disk is titled Melodize, for some reason it does not contain the MELODIZE program.
+Instead it contains a program called COMPOSE, which is almost identical in content to MELODIZE apart from slight differences.
+The disk's HELLO program is a modification of the August 1980 version of the DOS 3.3 HELLO. The disk includes LOADER.OBJ0, but this is used from the January 1983 version of DOS 3.3 onward, so this older HELLO does not use it directly. Furthermore, the INTBASIC file that gets loaded also has special contents that differ from Apple's genuine one.
+If you try to boot this disk on an Apple \]\[+ system with a Language Card installed, INTBASIC does not become active and the system stops at the prompt, but on a //e, COMPOSE starts automatically.
+It also contains a small machine-code program called ORGUE (French for "organ"), whose display after launch is in French, but it gives the impression of being unfinished.
+The disk contains 14 songs of data, and including these sample songs, almost everything on this disk is in English.
+Some programs, such as PLAY and DISCO, can also be seen to have "ALF Products Inc." in their REM statements.
+From these points, this disk is considered to be a working disk containing pre-localization programs, such as LOADER.OBJ0 and COMPOSE, and song data.
+
+#### Vista Music Machine 9 Voices Slot autofind.dsk
+
+Nearly all the files on this disk have been localized into French. Sample songs M:1 through M:10 are the same song data as the same-named files on the Melodize disk, with the title text displayed during playback translated into French.
+LOADER.OBJ0 and COMPOSE have also been put into French. In addition, it contains a number of demos and French-language programs that I have not seen elsewhere.
+My overall impression is that Slot autofind is the localized French system disk. This disk will likely be of particular interest to French-speaking users.
 Incidentally, booting this disk displays a demo menu screen, but because it uses lowercase letters, on machines earlier than the //e that part is garbled into digits and symbols.
+
+## MELODIZE and COMPOSE
+
+It is fairly certain that these programs derive from ALF Products' ENTRY, but examining their contents gives rise to a hypothesis about how the programs evolved.
+
+**COMPOSE was created before MELODIZE.**
+
+The difference between the main-body images of COMPOSE and MELODIZE is only eight bytes, as follows.
+
+- `$0AA6`: COMPOSE has `$00`; MELODIZE has `$4C`.
+  In COMPOSE this address is `$00`, the same as in ENTRY. In MELODIZE it is `$4C` (JMP), but this is a work-variable area that is cleared to zero when playback starts, so it does not affect operation.
+- `$4EB9`–`$4EBF`: COMPOSE has the same `INTEGER` as ENTRY; in MELODIZE it has been replaced with `\` followed by six spaces.
+  This disables the INT command (which exits the score-editing screen to the system prompt) and makes `\` perform that function instead.
+
+These programs have the following loaders, written in BASIC.
+
+**ENTRY (ALF MC16)**
+
+```basic
+10 SLOT=5:UNITS=1
+20 TSLOT=8
+30 REM   ENTRY   ALF PRODUCTS INC.
+40 POKE 0,SLOT*16: POKE 1,UNITS: POKE 2,TSLOT*16: POKE 3,32: POKE 4,44: POKE 5,254: POKE 6,76: POKE 7,3: POKE 8,12
+50 POKE 60, PEEK (76): POKE 61, PEEK (77)-72: POKE 62, PEEK (76): POKE 63, PEEK (77): POKE 66,0: POKE 67,8: CALL 3
+```
+
+**COMPOSE from Melodize disk**
+
+```basic
+10 SLOT=4:UNITS=3
+20 TSLOT=8
+40 POKE 0,SLOT*16: POKE 1,UNITS: POKE 2,TSLOT*16: POKE 3,32: POKE 4,44: POKE 5,254: POKE 6,76: POKE 7,3: POKE 8,12
+50 POKE 60, PEEK (76): POKE 61, PEEK (77)-72: POKE 62, PEEK (76): POKE 63, PEEK (77): POKE 66,0: POKE 67,8: POKE 76,79: POKE 77,149: CALL 3
+```
+
+**MELODIZE from Music 85 Watt**
+
+```basic
+10 REM  AY-3-8910 COMPOSE
+20 POKE 0,64: POKE 1,3: POKE 2,128: POKE 3,32: POKE 4,44: POKE 5,254: POKE 6,76: POKE 7,3: POKE 8,12
+30 POKE 60, PEEK (76): POKE 61, PEEK (77)-72: POKE 62, PEEK (76): POKE 63, PEEK (77): POKE 66,0: POKE 67,8: POKE 76,79: POKE 77,149: CALL 3
+```
+
+- Line 30 of ENTRY has been deleted in COMPOSE.
+- Line 10 of MELODIZE contains the remark `REM AY-3-8910 COMPOSE`.
+- COMPOSE's loader is in the same form as ENTRY's, setting the variables `SLOT=4:UNITS=3` and `TSLOT=8`; it keeps lines 40 and 50 and adds POKEs that change the HIMEM setting.
+- MELODIZE uses no variables and is simplified to the fixed values `POKE 0,64:POKE 1,3:POKE 2,128`, with the line numbers tidied up to 10, 20, and 30.
+
+**Interpretation**
+
+These differences are most naturally read as a change from "a form in which a modifier tinkered with the original" to "a form tidied up for distribution". There seems to be no motive for the reverse direction (restoring a tidied loader to the original form, reinstating the deleted INTEGER command, and deleting the REM as well). It seems reasonable to think that a modification of ALF's ENTRY for the AY-3-8910 existed first as "COMPOSE", and was then repackaged as the "MELODIZE" found in Vista's manual.
 
 ## Sample Song Lists
 
@@ -226,4 +303,4 @@ Incidentally, booting this disk displays a demo menu screen, but because it uses
 
 [^2]: The early Apple \]\[ had Integer BASIC built in as standard and could be used immediately on power-up. The HELLO program that runs automatically when a disk boots, however, is written in Applesoft BASIC, which became standard on the later Apple \]\[+. To switch between the two, you add memory in an expansion slot and load whichever BASIC is missing into it from disk. The INTBASIC file is the image for that purpose, but loading it takes a certain amount of time, and the BASIC image occupies space on the disk.
 
-[^3]: Unlike the 10 KB file on the Apple II DOS 3.3 master disk, these INTBASIC files appear to be a straight binary save of the memory contents of the machine the authors were using, and all are 12 KB. The contents are: Programmer's Aid #1 at memory addresses `$D000` to `$D7FF`, a fragment of Applesoft BASIC at `$D800` to `$DFFF`, Integer BASIC at `$E000` to `$F7FF`, and an Autostart ROM image at `$F800` to `$FFFF`. Only the one on the Melodize disk differs from the rest, with patches applied at various places in the image.
+[^3]: Unlike the 10 KB file on the master disk of the later versions of Apple II DOS 3.3, these INTBASIC files are images of the earlier version, all 12 KB in size. Apart from the one on the Melodize disk, their contents are the same as Apple's genuine INTBASIC file, but only the one on the Melodize disk differs from the others, with patches applied at various places in the image.
